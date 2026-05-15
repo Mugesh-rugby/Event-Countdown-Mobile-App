@@ -103,7 +103,7 @@ Make sure the following are installed:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/event-countdown-app.git
+git clone https://github.com/Mugesh-rugby/event-countdown-app.git
 ```
 
 ---
